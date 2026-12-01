@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01T10:43:18.106343+00:00",
+  "updated_at": "2026-12-01T18:03:14.099383+00:00",
   "total_sources": 28,
   "successful_sources": 18,
   "failed_sources": 10,
-  "fetched_entries": 3374,
+  "fetched_entries": 3376,
   "new_matches": 1,
-  "stored_items": 155,
+  "stored_items": 156,
   "sources": [
     {
       "url": "https://www.nature.com/nenergy.rss",
@@ -231,7 +231,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/01672738",
       "source": "ScienceDirect Publication: Solid State Ionics",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null,
       "warning": null,
       "http_status": 200,
@@ -261,7 +261,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/22112855",
       "source": "ScienceDirect Publication: Nano Energy",
       "ok": true,
-      "count": 96,
+      "count": 97,
       "error": null,
       "warning": null,
       "http_status": 200,
