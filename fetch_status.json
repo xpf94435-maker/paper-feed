@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T10:53:15.816392+00:00",
+  "updated_at": "2026-12-09T01:49:48.568635+00:00",
   "total_sources": 28,
   "successful_sources": 18,
   "failed_sources": 10,
-  "fetched_entries": 1472,
-  "new_matches": 2,
+  "fetched_entries": 1554,
+  "new_matches": 0,
   "stored_items": 177,
   "sources": [
     {
@@ -151,7 +151,7 @@
       "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
       "source": "Wiley: Advanced Functional Materials: Table of Contents",
       "ok": true,
-      "count": 139,
+      "count": 223,
       "error": null,
       "warning": null,
       "http_status": 200,
@@ -241,7 +241,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/03787753",
       "source": "ScienceDirect Publication: Journal of Power Sources",
       "ok": true,
-      "count": 100,
+      "count": 98,
       "error": null,
       "warning": null,
       "http_status": 200,
