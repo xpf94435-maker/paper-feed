@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T15:02:51.978700+00:00",
+  "updated_at": "2026-12-17T20:32:43.908943+00:00",
   "total_sources": 28,
   "successful_sources": 18,
   "failed_sources": 10,
-  "fetched_entries": 2051,
+  "fetched_entries": 2022,
   "new_matches": 2,
-  "stored_items": 190,
+  "stored_items": 192,
   "sources": [
     {
       "url": "https://www.nature.com/nenergy.rss",
@@ -261,7 +261,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/22112855",
       "source": "ScienceDirect Publication: Nano Energy",
       "ok": true,
-      "count": 100,
+      "count": 71,
       "error": null,
       "warning": null,
       "http_status": 200,
