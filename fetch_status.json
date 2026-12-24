@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T15:40:20.122721+00:00",
+  "updated_at": "2026-12-24T21:16:34.405699+00:00",
   "total_sources": 28,
-  "successful_sources": 14,
-  "failed_sources": 14,
-  "fetched_entries": 2609,
-  "new_matches": 3,
+  "successful_sources": 13,
+  "failed_sources": 15,
+  "fetched_entries": 2601,
+  "new_matches": 0,
   "stored_items": 210,
   "sources": [
     {
@@ -19,13 +19,13 @@
     },
     {
       "url": "https://www.nature.com/nmat.rss",
-      "source": "Nature Materials",
-      "ok": true,
-      "count": 8,
-      "error": null,
+      "source": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Backend is unhealthy",
       "warning": null,
-      "http_status": 200,
-      "attempts": 1
+      "http_status": 503,
+      "attempts": 2
     },
     {
       "url": "https://www.nature.com/ncomms.rss",
