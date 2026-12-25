@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25T15:41:17.472644+00:00",
+  "updated_at": "2026-12-25T21:17:52.730220+00:00",
   "total_sources": 28,
   "successful_sources": 12,
   "failed_sources": 16,
   "fetched_entries": 2716,
-  "new_matches": 4,
+  "new_matches": 0,
   "stored_items": 214,
   "sources": [
     {
