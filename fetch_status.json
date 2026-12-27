@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T05:37:11.512170+00:00",
+  "updated_at": "2026-12-27T15:17:08.071180+00:00",
   "total_sources": 28,
   "successful_sources": 12,
   "failed_sources": 16,
-  "fetched_entries": 2800,
+  "fetched_entries": 2802,
   "new_matches": 0,
   "stored_items": 214,
   "sources": [
@@ -261,7 +261,7 @@
       "url": "https://rss.sciencedirect.com/publication/science/22112855",
       "source": "ScienceDirect Publication: Nano Energy",
       "ok": true,
-      "count": 98,
+      "count": 100,
       "error": null,
       "warning": null,
       "http_status": 200,
