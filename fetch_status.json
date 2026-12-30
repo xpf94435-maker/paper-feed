@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T06:11:08.239435+00:00",
+  "updated_at": "2026-12-30T16:01:33.855335+00:00",
   "total_sources": 28,
   "successful_sources": 18,
   "failed_sources": 10,
   "fetched_entries": 3020,
-  "new_matches": 0,
-  "stored_items": 216,
+  "new_matches": 1,
+  "stored_items": 217,
   "sources": [
     {
       "url": "https://www.nature.com/nenergy.rss",
