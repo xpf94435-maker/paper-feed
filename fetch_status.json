@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-12-29T16:30:35.009763+00:00",
+  "updated_at": "2026-12-30T06:11:08.239435+00:00",
   "total_sources": 28,
-  "successful_sources": 12,
-  "failed_sources": 16,
-  "fetched_entries": 2972,
-  "new_matches": 1,
+  "successful_sources": 18,
+  "failed_sources": 10,
+  "fetched_entries": 3020,
+  "new_matches": 0,
   "stored_items": 216,
   "sources": [
     {
       "url": "https://www.nature.com/nenergy.rss",
-      "source": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found",
+      "source": "Nature Energy",
+      "ok": true,
+      "count": 8,
+      "error": null,
       "warning": null,
-      "http_status": 404,
-      "attempts": 2
+      "http_status": 200,
+      "attempts": 1
     },
     {
       "url": "https://www.nature.com/nmat.rss",
-      "source": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found",
+      "source": "Nature Materials",
+      "ok": true,
+      "count": 8,
+      "error": null,
       "warning": null,
-      "http_status": 404,
-      "attempts": 2
+      "http_status": 200,
+      "attempts": 1
     },
     {
       "url": "https://www.nature.com/ncomms.rss",
-      "source": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found",
+      "source": "Nature Communications",
+      "ok": true,
+      "count": 8,
+      "error": null,
       "warning": null,
-      "http_status": 404,
-      "attempts": 2
+      "http_status": 200,
+      "attempts": 1
     },
     {
       "url": "https://www.nature.com/nchem.rss",
-      "source": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found",
+      "source": "Nature Chemistry",
+      "ok": true,
+      "count": 8,
+      "error": null,
       "warning": null,
-      "http_status": 404,
-      "attempts": 2
+      "http_status": 200,
+      "attempts": 1
     },
     {
       "url": "https://www.nature.com/natrevmats.rss",
-      "source": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found",
+      "source": "Nature Reviews Materials",
+      "ok": true,
+      "count": 8,
+      "error": null,
       "warning": null,
-      "http_status": 404,
-      "attempts": 2
+      "http_status": 200,
+      "attempts": 1
     },
     {
       "url": "https://www.nature.com/commsmat.rss",
-      "source": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found",
+      "source": "Communications Materials",
+      "ok": true,
+      "count": 8,
+      "error": null,
       "warning": null,
-      "http_status": 404,
-      "attempts": 2
+      "http_status": 200,
+      "attempts": 1
     },
     {
       "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=aelccp",
